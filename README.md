@@ -58,90 +58,90 @@ The global time-series database market is estimated at roughly **$1.5B–$2.5B**
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Netdata](https://github.com/netdata/netdata)** <a href="https://github.com/netdata/netdata/stargazers"><img src="https://img.shields.io/github/stars/netdata/netdata?style=social&color=white" alt="GitHub stars"></a>  
+- **[Netdata](https://github.com/netdata/netdata)** <a href="https://github.com/netdata/netdata/stargazers"><img src="https://img.shields.io/github/stars/netdata/netdata?style=social&color=white" alt="GitHub_Stars"></a>  
   Real-time, per-second infrastructure monitoring and distributed time-series database engine with zero-configuration collectors and ML anomaly detection.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** <a href="https://github.com/prometheus/prometheus/stargazers"><img src="https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white" alt="GitHub stars"></a>  
+- **[Prometheus](https://github.com/prometheus/prometheus)** <a href="https://github.com/prometheus/prometheus/stargazers"><img src="https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF graduated systems monitoring and time-series database featuring a multidimensional data model, PromQL query language, and pull-based scraping.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** <a href="https://github.com/ClickHouse/ClickHouse/stargazers"><img src="https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white" alt="GitHub stars"></a>  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** <a href="https://github.com/ClickHouse/ClickHouse/stargazers"><img src="https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white" alt="GitHub_Stars"></a>  
   Blazing-fast open-source column-oriented DBMS widely deployed for high-volume time-series analytics, log telemetry, and real-time observability.
 
-- **[InfluxDB](https://github.com/influxdata/influxdb)** <a href="https://github.com/influxdata/influxdb/stargazers"><img src="https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white" alt="GitHub stars"></a>  
+- **[InfluxDB](https://github.com/influxdata/influxdb)** <a href="https://github.com/influxdata/influxdb/stargazers"><img src="https://img.shields.io/github/stars/influxdata/influxdb?style=social&color=white" alt="GitHub_Stars"></a>  
   Popular open-source time-series database built in Rust (v3 core on Apache Arrow/Parquet) for high-speed ingestion and SQL/InfluxQL querying of metrics and events.
 
-- **[TDengine](https://github.com/taosdata/TDengine)** <a href="https://github.com/taosdata/TDengine/stargazers"><img src="https://img.shields.io/github/stars/taosdata/TDengine?style=social&color=white" alt="GitHub stars"></a>  
+- **[TDengine](https://github.com/taosdata/TDengine)** <a href="https://github.com/taosdata/TDengine/stargazers"><img src="https://img.shields.io/github/stars/taosdata/TDengine?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance open-source time-series database optimized for IoT, IIoT, and IT infrastructure with one-table-per-device modeling and SQL support.
 
-- **[TimescaleDB](https://github.com/timescale/timescaledb)** <a href="https://github.com/timescale/timescaledb/stargazers"><img src="https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white" alt="GitHub stars"></a>  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** <a href="https://github.com/timescale/timescaledb/stargazers"><img src="https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source time-series and real-time analytics database packaged as a PostgreSQL extension with hypertables, continuous aggregates, and columnar compression.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** <a href="https://github.com/openobserve/openobserve/stargazers"><img src="https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white" alt="GitHub stars"></a>  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** <a href="https://github.com/openobserve/openobserve/stargazers"><img src="https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white" alt="GitHub_Stars"></a>  
   Cloud-native observability platform written in Rust for logs, metrics, and time-series traces with Parquet storage and PromQL/SQL support.
 
-- **[Vector](https://github.com/vectordotdev/vector)** <a href="https://github.com/vectordotdev/vector/stargazers"><img src="https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white" alt="GitHub stars"></a>  
+- **[Vector](https://github.com/vectordotdev/vector)** <a href="https://github.com/vectordotdev/vector/stargazers"><img src="https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance Rust-based observability data pipelines routing metrics and time-series events into TSDBs.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** <a href="https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers"><img src="https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white" alt="GitHub stars"></a>  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** <a href="https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers"><img src="https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white" alt="GitHub_Stars"></a>  
   Fast, resource-efficient open-source time-series database and long-term remote storage for Prometheus offering high compression and MetricsQL.
 
-- **[Telegraf](https://github.com/influxdata/telegraf)** <a href="https://github.com/influxdata/telegraf/stargazers"><img src="https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white" alt="GitHub stars"></a>  
+- **[Telegraf](https://github.com/influxdata/telegraf)** <a href="https://github.com/influxdata/telegraf/stargazers"><img src="https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white" alt="GitHub_Stars"></a>  
   Plugin-driven open-source server agent used to collect and route time-series metrics from 300+ sources.
 
-- **[QuestDB](https://github.com/questdb/questdb)** <a href="https://github.com/questdb/questdb/stargazers"><img src="https://img.shields.io/github/stars/questdb/questdb?style=social&color=white" alt="GitHub stars"></a>  
+- **[QuestDB](https://github.com/questdb/questdb)** <a href="https://github.com/questdb/questdb/stargazers"><img src="https://img.shields.io/github/stars/questdb/questdb?style=social&color=white" alt="GitHub_Stars"></a>  
   Ultra-fast open-source time-series database featuring SIMD-accelerated column-oriented storage, InfluxDB Line Protocol ingestion, and PostgreSQL wire compatibility.
 
-- **[Thanos](https://github.com/thanos-io/thanos)** <a href="https://github.com/thanos-io/thanos/stargazers"><img src="https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white" alt="GitHub stars"></a>  
+- **[Thanos](https://github.com/thanos-io/thanos)** <a href="https://github.com/thanos-io/thanos/stargazers"><img src="https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF open-source highly available Prometheus setup with unlimited object-storage retention, global query view, and automatic downsampling.
 
-- **[Apache Druid](https://github.com/apache/druid)** <a href="https://github.com/apache/druid/stargazers"><img src="https://img.shields.io/github/stars/apache/druid?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache Druid](https://github.com/apache/druid)** <a href="https://github.com/apache/druid/stargazers"><img src="https://img.shields.io/github/stars/apache/druid?style=social&color=white" alt="GitHub_Stars"></a>  
   High-performance, real-time open-source analytics database engineered for fast time-series slicing, event-driven ingestion, and sub-second OLAP queries.
 
-- **[Nightingale](https://github.com/ccfos/nightingale)** <a href="https://github.com/ccfos/nightingale/stargazers"><img src="https://img.shields.io/github/stars/ccfos/nightingale?style=social&color=white" alt="GitHub stars"></a>  
+- **[Nightingale](https://github.com/ccfos/nightingale)** <a href="https://github.com/ccfos/nightingale/stargazers"><img src="https://img.shields.io/github/stars/ccfos/nightingale?style=social&color=white" alt="GitHub_Stars"></a>  
   All-in-one cloud-native observability and alerting platform integrating seamlessly with Prometheus, VictoriaMetrics, and Mimir time-series backends.
 
-- **[RisingWave](https://github.com/risingwavelabs/risingwave)** <a href="https://github.com/risingwavelabs/risingwave/stargazers"><img src="https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white" alt="GitHub stars"></a>  
+- **[RisingWave](https://github.com/risingwavelabs/risingwave)** <a href="https://github.com/risingwavelabs/risingwave/stargazers"><img src="https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white" alt="GitHub_Stars"></a>  
   Real-time SQL stream processing and continuous materialized rollups over incoming time-series streams.
 
-- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** <a href="https://github.com/GreptimeTeam/greptimedb/stargazers"><img src="https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white" alt="GitHub stars"></a>  
+- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** <a href="https://github.com/GreptimeTeam/greptimedb/stargazers"><img src="https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white" alt="GitHub_Stars"></a>  
   Cloud-native, distributed open-source time-series database written in Rust supporting SQL, PromQL, and object-storage-backed separation of compute and storage.
 
-- **[Apache IoTDB](https://github.com/apache/iotdb)** <a href="https://github.com/apache/iotdb/stargazers"><img src="https://img.shields.io/github/stars/apache/iotdb?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache IoTDB](https://github.com/apache/iotdb)** <a href="https://github.com/apache/iotdb/stargazers"><img src="https://img.shields.io/github/stars/apache/iotdb?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache top-level open-source IoT native time-series database with edge-cloud synchronization, TsFile columnar format, and high-throughput ingestion.
 
-- **[Apache Pinot](https://github.com/apache/pinot)** <a href="https://github.com/apache/pinot/stargazers"><img src="https://img.shields.io/github/stars/apache/pinot?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache Pinot](https://github.com/apache/pinot)** <a href="https://github.com/apache/pinot/stargazers"><img src="https://img.shields.io/github/stars/apache/pinot?style=social&color=white" alt="GitHub_Stars"></a>  
   Distributed open-source real-time OLAP and time-series datastore designed to ingest streaming events from Kafka and serve ultra-low-latency user-facing queries.
 
-- **[Graphite (Carbon & Whisper)](https://github.com/graphite-project/graphite-web)** <a href="https://github.com/graphite-project/graphite-web/stargazers"><img src="https://img.shields.io/github/stars/graphite-project/graphite-web?style=social&color=white" alt="GitHub stars"></a>  
+- **[Graphite (Carbon & Whisper)](https://github.com/graphite-project/graphite-web)** <a href="https://github.com/graphite-project/graphite-web/stargazers"><img src="https://img.shields.io/github/stars/graphite-project/graphite-web?style=social&color=white" alt="GitHub_Stars"></a>  
   Established open-source enterprise-ready monitoring and time-series storage engine for collecting, storing, and rendering numeric time-series data.
 
-- **[Cortex](https://github.com/cortexproject/cortex)** <a href="https://github.com/cortexproject/cortex/stargazers"><img src="https://img.shields.io/github/stars/cortexproject/cortex?style=social&color=white" alt="GitHub stars"></a>  
+- **[Cortex](https://github.com/cortexproject/cortex)** <a href="https://github.com/cortexproject/cortex/stargazers"><img src="https://img.shields.io/github/stars/cortexproject/cortex?style=social&color=white" alt="GitHub_Stars"></a>  
   CNCF open-source horizontally scalable, multi-tenant Prometheus-as-a-Service time-series engine backed by cloud object stores and key-value databases.
 
-- **[Grafana Mimir](https://github.com/grafana/mimir)** <a href="https://github.com/grafana/mimir/stargazers"><img src="https://img.shields.io/github/stars/grafana/mimir?style=social&color=white" alt="GitHub stars"></a>  
+- **[Grafana Mimir](https://github.com/grafana/mimir)** <a href="https://github.com/grafana/mimir/stargazers"><img src="https://img.shields.io/github/stars/grafana/mimir?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source, horizontally scalable, multi-tenant time-series database providing long-term storage for Prometheus metrics across object stores.
 
-- **[OpenTSDB](https://github.com/OpenTSDB/opentsdb)** <a href="https://github.com/OpenTSDB/opentsdb/stargazers"><img src="https://img.shields.io/github/stars/OpenTSDB/opentsdb?style=social&color=white" alt="GitHub stars"></a>  
+- **[OpenTSDB](https://github.com/OpenTSDB/opentsdb)** <a href="https://github.com/OpenTSDB/opentsdb/stargazers"><img src="https://img.shields.io/github/stars/OpenTSDB/opentsdb?style=social&color=white" alt="GitHub_Stars"></a>  
   Scalable, distributed open-source time-series database built atop Apache HBase and Cassandra for storing and serving massive infrastructure metrics.
 
-- **[M3DB](https://github.com/m3db/m3)** <a href="https://github.com/m3db/m3/stargazers"><img src="https://img.shields.io/github/stars/m3db/m3?style=social&color=white" alt="GitHub stars"></a>  
+- **[M3DB](https://github.com/m3db/m3)** <a href="https://github.com/m3db/m3/stargazers"><img src="https://img.shields.io/github/stars/m3db/m3?style=social&color=white" alt="GitHub_Stars"></a>  
   Distributed open-source time-series database and reverse index originally built at Uber to store billions of metrics with low-latency aggregation.
 
-- **[Beringei](https://github.com/facebookarchive/beringei)** <a href="https://github.com/facebookarchive/beringei/stargazers"><img src="https://img.shields.io/github/stars/facebookarchive/beringei?style=social&color=white" alt="GitHub stars"></a>  
+- **[Beringei](https://github.com/facebookarchive/beringei)** <a href="https://github.com/facebookarchive/beringei/stargazers"><img src="https://img.shields.io/github/stars/facebookarchive/beringei?style=social&color=white" alt="GitHub_Stars"></a>  
   Meta's Gorilla-paper in-memory time-series storage engine introducing delta-of-delta timestamp compression.
 
-- **[Apache HoraeDB (CeresDB)](https://github.com/apache/horaedb)** <a href="https://github.com/apache/horaedb/stargazers"><img src="https://img.shields.io/github/stars/apache/horaedb?style=social&color=white" alt="GitHub stars"></a>  
+- **[Apache HoraeDB (CeresDB)](https://github.com/apache/horaedb)** <a href="https://github.com/apache/horaedb/stargazers"><img src="https://img.shields.io/github/stars/apache/horaedb?style=social&color=white" alt="GitHub_Stars"></a>  
   Apache open-source, high-performance distributed time-series database built in Rust for cloud-native observability and IoT workloads.
 
-- **[GridDB](https://github.com/griddb/griddb)** <a href="https://github.com/griddb/griddb/stargazers"><img src="https://img.shields.io/github/stars/griddb/griddb?style=social&color=white" alt="GitHub stars"></a>  
+- **[GridDB](https://github.com/griddb/griddb)** <a href="https://github.com/griddb/griddb/stargazers"><img src="https://img.shields.io/github/stars/griddb/griddb?style=social&color=white" alt="GitHub_Stars"></a>  
   Open-source in-memory and disk-backed Key-Container time-series database tailored for IoT and big data.
 
-- **[CnosDB](https://github.com/cnosdb/cnosdb)** <a href="https://github.com/cnosdb/cnosdb/stargazers"><img src="https://img.shields.io/github/stars/cnosdb/cnosdb?style=social&color=white" alt="GitHub stars"></a>  
+- **[CnosDB](https://github.com/cnosdb/cnosdb)** <a href="https://github.com/cnosdb/cnosdb/stargazers"><img src="https://img.shields.io/github/stars/cnosdb/cnosdb?style=social&color=white" alt="GitHub_Stars"></a>  
   Cloud-native, distributed open-source time-series database written in Rust featuring high compression, multi-tenancy, and separation of compute and storage.
 
-- **[RRDtool](https://github.com/oetiker/rrdtool-1.x)** <a href="https://github.com/oetiker/rrdtool-1.x/stargazers"><img src="https://img.shields.io/github/stars/oetiker/rrdtool-1.x?style=social&color=white" alt="GitHub stars"></a>  
+- **[RRDtool](https://github.com/oetiker/rrdtool-1.x)** <a href="https://github.com/oetiker/rrdtool-1.x/stargazers"><img src="https://img.shields.io/github/stars/oetiker/rrdtool-1.x?style=social&color=white" alt="GitHub_Stars"></a>  
   Classic open-source round-robin database and graphing system designed to store and consolidate fixed-size time-series network and system telemetry.
 
 **Frameworks for building custom systems**: Combine **Telegraf** or **Vector** (telemetry ingestion), **TimescaleDB** or **QuestDB** (SQL time-series & financial ticks), **VictoriaMetrics** or **GreptimeDB** (high-cardinality Prometheus/IoT metrics), and **Grafana** (real-time visualization & alerting) for a complete open-source Time-Series Database stack.
